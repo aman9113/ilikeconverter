@@ -6,7 +6,7 @@ import { requireCmsAdmin } from "@/lib/cms-auth";
 import { getAboutContent } from "@/lib/cms";
 import { tools } from "@/data/tools";
 
-export const instant = false;
+
 
 const defaultAboutTitle = "We build tools that make documents feel effortless.";
 const defaultAboutBody =

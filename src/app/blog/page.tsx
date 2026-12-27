@@ -3,7 +3,7 @@ import { SiteHeader } from "@/components/site-header";
 import Link from "next/link";
 import { getPublishedPosts } from "@/lib/cms";
 
-export const instant = false;
+
 
 export default async function BlogPage() {
   const posts = await getPublishedPosts();

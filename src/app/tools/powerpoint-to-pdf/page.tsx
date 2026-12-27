@@ -6,7 +6,7 @@ import { getToolMetadata } from "@/lib/cms";
 
 const tool = getTool("powerpoint-to-pdf");
 
-export const instant = false;
+
 
 export async function generateMetadata(): Promise<Metadata> {
   return getToolMetadata(tool.slug, `${tool.name} | iLikeConverter`, tool.description);

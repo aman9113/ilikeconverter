@@ -4,7 +4,7 @@ import { SiteHeader } from "@/components/site-header";
 import { CmsMarkdown } from "@/components/cms-markdown";
 import { getAboutContent } from "@/lib/cms";
 
-export const instant = false;
+
 
 const defaultTitle = "We build tools that make documents feel effortless.";
 const defaultBody =

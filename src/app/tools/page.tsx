@@ -6,7 +6,7 @@ import { ToolCard } from "@/components/tool-card";
 import { tools } from "@/data/tools";
 import { getAllToolContent } from "@/lib/cms";
 
-export const instant = false;
+
 
 // Live tools first, then the rest in their original order.
 const sortedTools = [...tools].sort((a, b) => Number(b.available) - Number(a.available));

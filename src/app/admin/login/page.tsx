@@ -4,7 +4,7 @@ import { SiteFooter } from "@/components/site-footer";
 import { SiteHeader } from "@/components/site-header";
 import { isSupabaseConfigured } from "@/lib/supabase/server";
 
-export const instant = false;
+
 
 const loginErrors: Record<string, string> = {
   credentials: "Login failed. Check your email and password.",

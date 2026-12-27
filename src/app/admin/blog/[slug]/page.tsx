@@ -5,7 +5,7 @@ import { SiteFooter } from "@/components/site-footer";
 import { SiteHeader } from "@/components/site-header";
 import { requireCmsAdmin } from "@/lib/cms-auth";
 
-export const instant = false;
+
 
 export default async function EditBlogPostPage({
   params,

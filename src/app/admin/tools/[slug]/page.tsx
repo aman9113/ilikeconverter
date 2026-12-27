@@ -7,7 +7,7 @@ import { requireCmsAdmin } from "@/lib/cms-auth";
 import { getToolContent } from "@/lib/cms";
 import { tools } from "@/data/tools";
 
-export const instant = false;
+
 
 export default async function EditToolContentPage({
   params,
