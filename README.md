@@ -1,4 +1,4 @@
-# iLikeConverter
+# i Like Converter
 
 Online PDF toolkit built with Next.js 16. It has 34 tools: merge, split, compress, convert, edit, sign, protect, OCR, AI summaries and more.
 
