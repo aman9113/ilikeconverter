@@ -1,5 +1,6 @@
 "use client";
 
+import { useCustomer } from "@/lib/customer";
 import Link from "next/link";
 import { Menu, Sparkles, X } from "lucide-react";
 import { useState } from "react";
@@ -56,6 +57,7 @@ const navGroups = [
 ] as const;
 
 export function SiteHeader() {
+  const { email } = useCustomer();
   const [menuOpen, setMenuOpen] = useState(false);
 
   return (
@@ -72,7 +74,7 @@ export function SiteHeader() {
           </button>
 
           <Link href="/" className="flex items-center gap-2 text-2xl font-black tracking-tight text-slate-900">
-            <span className="text-xl font-black text-slate-900">iLove</span>
+            <span className="text-xl font-black text-slate-900">iLike</span>
             <span className="relative inline-flex items-center justify-center">
               <span className="text-3xl font-black text-slate-900">Converter</span>
               <Sparkles className="absolute -right-5 -top-2 h-4 w-4 text-red-500" fill="currentColor" />
@@ -108,7 +110,7 @@ export function SiteHeader() {
 
         <div className="flex items-center gap-3">
           <Link href="/login" className="hidden rounded-full border border-slate-200 px-4 py-2 text-sm font-semibold text-slate-700 transition hover:bg-slate-50 sm:inline-flex">
-            Log in
+            {email ? "Account" : "Log in"}
           </Link>
           <Link href="/tools/merge-pdf" className="inline-flex items-center rounded-full bg-slate-900 px-4 py-2 text-sm font-semibold text-white shadow-sm transition hover:bg-slate-800">
             Start free
@@ -120,6 +122,7 @@ export function SiteHeader() {
         <div className="border-t border-slate-200 bg-white lg:hidden">
           <div className="mx-auto max-w-7xl space-y-5 px-4 py-4 sm:px-6">
             <div className="space-y-2">
+              <Link href="/login" className="block px-3 py-2 text-sm font-medium sm:hidden">{email ? "Account" : "Log in"}</Link>
               <Link href="/" onClick={() => setMenuOpen(false)} className="block rounded-xl px-3 py-2 text-sm font-medium text-slate-700 hover:bg-slate-50 hover:text-slate-900">Home</Link>
               <Link href="/tools" onClick={() => setMenuOpen(false)} className="block rounded-xl px-3 py-2 text-sm font-medium text-slate-700 hover:bg-slate-50 hover:text-slate-900">All tools</Link>
               <Link href="/pricing" onClick={() => setMenuOpen(false)} className="block rounded-xl px-3 py-2 text-sm font-medium text-slate-700 hover:bg-slate-50 hover:text-slate-900">Pricing</Link>
@@ -151,3 +154,4 @@ export function SiteHeader() {
     </header>
   );
 }
+
