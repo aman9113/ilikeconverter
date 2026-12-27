@@ -112,8 +112,8 @@ export function SiteHeader() {
           <Link href="/login" className="hidden rounded-full border border-slate-200 px-4 py-2 text-sm font-semibold text-slate-700 transition hover:bg-slate-50 sm:inline-flex">
             {email ? "Account" : "Log in"}
           </Link>
-          <Link href="/tools/merge-pdf" className="inline-flex items-center rounded-full bg-slate-900 px-4 py-2 text-sm font-semibold text-white shadow-sm transition hover:bg-slate-800">
-            Start free
+          <Link href={email ? "/tools" : "/signup"} className="inline-flex items-center rounded-full bg-slate-900 px-4 py-2 text-sm font-semibold text-white shadow-sm transition hover:bg-slate-800">
+            {email ? "Browse tools" : "Start free"}
           </Link>
         </div>
       </div>
@@ -154,4 +154,5 @@ export function SiteHeader() {
     </header>
   );
 }
+
 

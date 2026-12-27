@@ -109,9 +109,14 @@ export type Database = {
     };
     Views: Record<string, never>;
     Functions: {
+      list_customer_accounts: {
+        Args: { page_number: number };
+        Returns: { id: string; full_name: string; email: string; registered: string; verified: boolean; last_login: string | null }[];
+      };
       is_cms_admin: { Args: Record<string, never>; Returns: boolean };
     };
     Enums: Record<string, never>;
     CompositeTypes: Record<string, never>;
   };
 };
+

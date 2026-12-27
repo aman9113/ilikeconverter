@@ -58,6 +58,7 @@ export default async function CmsDashboard({
           </form>
         </div>
 
+        <Link href="/admin/customers" className="mt-6 inline-block rounded-full bg-slate-900 px-5 py-3 text-sm font-semibold text-white">View customer accounts</Link>
         {savedKey && (
           <p
             aria-live="polite"
@@ -219,3 +220,4 @@ export default async function CmsDashboard({
     </>
   );
 }
+
